@@ -7,3 +7,4 @@ The API Application can be found here: https://github.com/ResiliencyWorkingGroup
 
 Contribution Guidelines can be found in the repository of the SPA project as of now.  
 
+The API is live at this site: http://resilience-api.azurewebsites.net/ 
