@@ -6,3 +6,4 @@ The Single Page App can be found here: https://github.com/ResiliencyWorkingGroup
 The API Application can be found here: https://github.com/ResiliencyWorkingGroup/resilience-map-api 
 
 Contribution Guidelines can be found in the repository of the SPA project as of now.  
+
